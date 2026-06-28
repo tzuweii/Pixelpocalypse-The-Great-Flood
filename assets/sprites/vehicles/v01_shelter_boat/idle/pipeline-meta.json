@@ -1,0 +1,531 @@
+{
+  "input": "assets/sprites/vehicles/v01_shelter_boat/idle/generated-raw-source.png",
+  "rows": 2,
+  "cols": 4,
+  "raw_size": [
+    1774,
+    887
+  ],
+  "chroma_key_rule": "remove pixels where R > 80, G < 50, B > 70, and alpha > 10",
+  "threshold_argument_ignored": 24,
+  "native_cell_size_detected": [
+    444,
+    444
+  ],
+  "frame_output_path": "assets/sprites/vehicles/v01_shelter_boat/idle/frames",
+  "preserve_native_source_resolution": true,
+  "downscale_used": false,
+  "resampling": "none",
+  "shared_scale": true,
+  "shared_scale_active": true,
+  "shared_scale_factor": 1,
+  "scaling_policy": "shared integer scale is applied during extraction; preferred 1x; no downscale; no resize unless --integer-upscale > 1; unequal source grid cells padded to native cell canvas; final canvas may be padded transparently without resizing sprite content",
+  "final_frame_canvas": [
+    512,
+    512
+  ],
+  "final_canvas_padding_offset": [
+    34,
+    34
+  ],
+  "crop_final_frames_to_tight_bbox": false,
+  "anchor_strategy": "largest_opaque_component_center_with_component_base_baseline",
+  "anchor_fallback_reason": "Hull-specific visual detection is not implemented in this deterministic processor; used center of the largest opaque component consistently for all frames.",
+  "target_anchor": [
+    231.0,
+    387.0
+  ],
+  "baseline_reference": "largest opaque component base",
+  "horizontal_anchor_reference": "largest opaque component center",
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "source_cell_size": [
+        444,
+        444
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        44,
+        118,
+        444,
+        391
+      ],
+      "largest_component_area": 72504,
+      "opaque_bbox_before_alignment": [
+        44,
+        118,
+        444,
+        391
+      ],
+      "anchor_before_alignment": [
+        244.0,
+        391.0
+      ],
+      "alignment_shift": [
+        -13,
+        -4
+      ],
+      "opaque_bbox_after_alignment": [
+        31,
+        114,
+        431,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        65,
+        148,
+        465,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "source_cell_size": [
+        443,
+        444
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        36,
+        117,
+        436,
+        392
+      ],
+      "largest_component_area": 72296,
+      "opaque_bbox_before_alignment": [
+        0,
+        117,
+        436,
+        392
+      ],
+      "anchor_before_alignment": [
+        236.0,
+        392.0
+      ],
+      "alignment_shift": [
+        -5,
+        -5
+      ],
+      "opaque_bbox_after_alignment": [
+        31,
+        112,
+        431,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        65,
+        146,
+        465,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "source_cell_size": [
+        443,
+        444
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        28,
+        116,
+        427,
+        387
+      ],
+      "largest_component_area": 71112,
+      "opaque_bbox_before_alignment": [
+        28,
+        116,
+        427,
+        387
+      ],
+      "anchor_before_alignment": [
+        227.5,
+        387.0
+      ],
+      "alignment_shift": [
+        4,
+        0
+      ],
+      "opaque_bbox_after_alignment": [
+        32,
+        116,
+        431,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        66,
+        150,
+        465,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        0,
+        3
+      ],
+      "source_box": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "source_cell_size": [
+        444,
+        444
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        25,
+        117,
+        415,
+        391
+      ],
+      "largest_component_area": 69491,
+      "opaque_bbox_before_alignment": [
+        25,
+        117,
+        415,
+        391
+      ],
+      "anchor_before_alignment": [
+        220.0,
+        391.0
+      ],
+      "alignment_shift": [
+        11,
+        -4
+      ],
+      "opaque_bbox_after_alignment": [
+        36,
+        113,
+        426,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        70,
+        147,
+        460,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "source_cell_size": [
+        444,
+        443
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        37,
+        83,
+        435,
+        358
+      ],
+      "largest_component_area": 70713,
+      "opaque_bbox_before_alignment": [
+        37,
+        83,
+        435,
+        358
+      ],
+      "anchor_before_alignment": [
+        236.0,
+        358.0
+      ],
+      "alignment_shift": [
+        -5,
+        29
+      ],
+      "opaque_bbox_after_alignment": [
+        32,
+        112,
+        430,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        66,
+        146,
+        464,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "source_cell_size": [
+        443,
+        443
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        32,
+        83,
+        430,
+        358
+      ],
+      "largest_component_area": 70978,
+      "opaque_bbox_before_alignment": [
+        32,
+        83,
+        430,
+        358
+      ],
+      "anchor_before_alignment": [
+        231.0,
+        358.0
+      ],
+      "alignment_shift": [
+        0,
+        29
+      ],
+      "opaque_bbox_after_alignment": [
+        32,
+        112,
+        430,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        66,
+        146,
+        464,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "source_cell_size": [
+        443,
+        443
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        23,
+        81,
+        420,
+        354
+      ],
+      "largest_component_area": 70659,
+      "opaque_bbox_before_alignment": [
+        23,
+        81,
+        420,
+        354
+      ],
+      "anchor_before_alignment": [
+        221.5,
+        354.0
+      ],
+      "alignment_shift": [
+        10,
+        33
+      ],
+      "opaque_bbox_after_alignment": [
+        33,
+        114,
+        430,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        67,
+        148,
+        464,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    },
+    {
+      "grid": [
+        1,
+        3
+      ],
+      "source_box": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "source_cell_size": [
+        444,
+        443
+      ],
+      "output_canvas_size": [
+        444,
+        444
+      ],
+      "component_count": 1,
+      "largest_component_bbox": [
+        19,
+        87,
+        410,
+        358
+      ],
+      "largest_component_area": 69357,
+      "opaque_bbox_before_alignment": [
+        19,
+        87,
+        410,
+        358
+      ],
+      "anchor_before_alignment": [
+        214.5,
+        358.0
+      ],
+      "alignment_shift": [
+        16,
+        29
+      ],
+      "opaque_bbox_after_alignment": [
+        35,
+        116,
+        426,
+        387
+      ],
+      "output_canvas_offset": [
+        34,
+        34
+      ],
+      "opaque_bbox_final_canvas": [
+        69,
+        150,
+        460,
+        421
+      ],
+      "edge_touch": false,
+      "resampling": "none",
+      "scale_factor_applied": 1
+    }
+  ],
+  "edge_touch_frames": []
+}

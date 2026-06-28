@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Pixelpocalypse: The Great Flood</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0e14;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+    }
+    #gameCanvas {
+      display: block;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <script src="src/utils/palette.js"></script>
+  <script src="src/utils/pixelDraw.js"></script>
+  <script src="src/core/engine.js"></script>
+  <script src="src/core/input.js"></script>
+  <script src="src/core/physics.js"></script>
+  <script src="src/world/obstacles.js"></script>
+  <script src="src/ui/hud.js"></script>
+  <script src="src/core/main.js"></script>
+</body>
+</html>

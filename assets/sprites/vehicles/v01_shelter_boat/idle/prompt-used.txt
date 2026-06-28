@@ -1,0 +1,55 @@
+Regenerate the raw sprite animation sheet for V-01 shelter boat idle.
+
+References:
+- Use the earlier cozy pixel-art farm/forest image only for pixel density, hard edge sharpness, warm readable color mood, and cozy indie pixel-art finish.
+- Use the generated 2 rows x 4 columns layout guide only for invisible equal frame slots, centering, spacing, and safe padding.
+- Do not reproduce guide boxes, safe-area rectangles, center marks, labels, borders, or guide background.
+
+Sheet:
+- Single sprite sheet, exactly 2 rows x 4 columns, 8 equal cells.
+- Read frames left to right across row 1, then row 2.
+- Prefer 2048 x 1024, 512 x 512 invisible cells.
+- Solid flat #FF00FF chroma-key background only.
+
+Subject:
+- V-01, a small handmade flood-survival raft that feels like a tiny cozy secret base.
+- Improvised, fragile, warm, personal, and readable.
+- Not a polished boat, canoe, fantasy boat, motorboat, or houseboat.
+- Include a low wooden plank hull, rope-lashed scrap frame, salvaged plastic bottles and containers under the hull, patched multi-color tarp canopy, one warm orange lantern, one backpack/storage bag, one survivor in a yellow hooded rain jacket, and one paddle resting naturally in the survivor's hands.
+- Only show the raft and survivor. No water, waterline, splash, ripple, foam, mist, smoke, dust, detached FX, or environmental scenery.
+
+View:
+- Strict 2D orthographic side view, right-facing.
+- No top-down view, no isometric view, no visible top plane, no perspective distortion.
+
+Style:
+- Pixel art, cozy indie game asset.
+- Bold chunky black outlines, minimum 5-8 pixels wide, on every sprite edge.
+- Hard pixel edges only; no anti-aliasing, sub-pixel blending, soft edges, semi-transparent edge pixels, or feathering.
+- Low pixel-count design with large readable pixel clusters, crisp silhouettes, simple symbolic details, and controlled rich colors.
+
+Color restriction:
+- No magenta, pink, violet, purple, fuchsia, mauve, lavender, plum, rosy decorative accents, or #FF00FF-adjacent pixels on the sprite.
+- Those colors are reserved only for the chroma-key background.
+- Tarp patches may be blue, dark teal, green, mustard yellow, tan, orange, brown, or gray.
+- Bottle colors may be blue, teal, green, gray, white, tan, or muted red-orange.
+
+Scale and containment:
+- In every invisible 512 x 512 cell, the full raft silhouette including canopy should fill about 75%-82% of cell width and 65%-72% of cell height.
+- Keep the raft large, readable, safely inside each cell, and with clear #FF00FF margin on all four sides.
+- No element may cross a cell edge.
+- Maintain the same raft identity, survivor identity, silhouette scale, and bounding box across all frames.
+
+Animation:
+- Subtle seamless idle loop.
+- Frame 1 neutral idle pose.
+- Frame 2 very small upward bob.
+- Frame 3 highest point of idle bob; canopy cloth sways slightly and lantern swings subtly.
+- Frame 4 beginning to settle.
+- Frame 5 lowest point of idle bob; survivor posture shifts slightly.
+- Frame 6 returning upward.
+- Frame 7 almost back to neutral.
+- Frame 8 matches Frame 1 for a seamless loop.
+- Motion remains extremely subtle.
+- Keep hull position visually stable and consistent; use raft body, hull base, and fixed hull center as the alignment reference.
+- Only secondary details like canopy cloth, lantern, and survivor breathing may move slightly.
